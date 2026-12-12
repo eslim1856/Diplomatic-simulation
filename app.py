@@ -37,7 +37,7 @@ def call_ai(prompt):
                     "content": prompt
                 }
             ],
-            "max_tokens": 400
+            "max_tokens": 8000
         },
         timeout=60
     )

@@ -78,6 +78,10 @@ def show_data_manager():
 
             save_data(country, records)
             st.success("파일 자료를 저장했습니다.")
+
+
+
+            
             st.rerun()
 
     with st.form("add_text_form"):
